@@ -2,7 +2,8 @@ Welcome to the wATLlib wiki!
 
 # Example Actitviy
 
-`java
+```java
+
 public class TextViewExScrollActivity extends ActionBarActivity implements ArticleView {
     /** helper for option menu bindings to TextViewEx options **/
     private TextOptionsHandler opts;
@@ -98,4 +99,4 @@ public class TextViewExScrollActivity extends ActionBarActivity implements Artic
         tv.setTextIsSelectable(true);
         if (Build.VERSION.SDK_INT>10) // if android version > 3.0 - turn on action mode 
             tv.setCustomSelectionActionModeCallback(new SampleActionModeCallback(tv));
-    }`
+    }```
